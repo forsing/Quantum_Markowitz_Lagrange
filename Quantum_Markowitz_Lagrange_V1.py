@@ -199,9 +199,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -2215,17 +2215,17 @@ NLL cele kombinacije: niže je bolje.
 loto7_4736_k99.csv
 Validacija: NLL 16.690515 | kola 710
 Test: NLL 16.678283 | kola 711
-NEXT: 07 09 13 24 28 31 37
+NEXT: 07 x 13 y 28 z 37
 
 loto7_4736_k99_loto_2990.csv
 Validacija: NLL 16.726979 | kola 448
 Test: NLL 16.767924 | kola 449
-NEXT: 11 12 14 15 23 33 34
+NEXT: 11 x 14 y 23 z 34
 
 loto7_4736_k99_loto_plus_1746.csv
 Validacija: NLL 16.945632 | kola 262
 Test: NLL 16.869229 | kola 262
-NEXT: 07 09 31 33 34 35 38
+NEXT: 07 x 31 y 34 z 38
 """
 
 
